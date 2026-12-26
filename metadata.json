@@ -1,0 +1,6 @@
+{
+  "name": "Barta",
+  "description": "Community-first social media platform with verified profiles, real-time messaging, and customizable Barta Servers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

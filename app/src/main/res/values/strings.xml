@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Barta</string>
+    <string name="tagline">Verified voices. Communities built on trust.</string>
+    <string name="sign_in_google">Continue with Google</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_messages">Messages</string>
+    <string name="nav_notifications">Alerts</string>
+    <string name="nav_settings">Settings</string>
+    <string name="verification_title">Free Blue Verification</string>
+    <string name="verification_consent_notice">Biometric verification requires your explicit consent. Temporary frames are never shared with other users or administrators and are discarded after provider processing.</string>
+    <string name="provider_unconfigured_banner">External provider not configured. Add endpoint credentials in AI Studio Secrets to enable live delivery.</string>
+    <string name="server_notice_pinned">Pinned Notice</string>
+    <string name="moderation_queue">Moderation Queue</string>
+    <string name="platform_admin">Platform Admin</string>
+</resources>
